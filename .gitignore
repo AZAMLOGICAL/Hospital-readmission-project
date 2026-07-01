@@ -1,0 +1,8 @@
+venv/
+theory.txt
+mlfow.db
+mlruns/
+artifacts/
+__pycache__/
+*.pyc
+.venv/
